@@ -5,7 +5,10 @@ import CommentaryCore
 struct SetupView: View {
     var onStart: (GameSetup) -> Void
     @State private var mode: MatchMode = .doubles
-    @State private var a1 = "", a2 = "", b1 = "", b2 = ""
+    @State private var a1 = ""
+    @State private var a2 = ""
+    @State private var b1 = ""
+    @State private var b2 = ""
     @State private var firstServer: TeamSide = .a
     @State private var style: VoiceStyle = .hype
     @State private var denied = false
