@@ -1,0 +1,30 @@
+name: build
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  core-tests:
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@v4
+      - run: swift test --package-path Packages/CommentaryCore
+  ipa:
+    needs: core-tests
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@v4
+      - run: brew install xcodegen
+      - run: xcodegen generate
+      - name: Build unsigned app
+        run: |
+          xcodebuild -project CommentaryV.xcodeproj -scheme CommentaryV -destination 'generic/platform=iOS' \
+            -configuration Release -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build
+      - name: Package ipa
+        run: |
+          mkdir Payload && cp -R build/Build/Products/Release-iphoneos/CommentaryV.app Payload/
+          zip -qr CommentaryV.ipa Payload
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CommentaryV-ipa
+          path: CommentaryV.ipa

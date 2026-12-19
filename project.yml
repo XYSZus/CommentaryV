@@ -1,0 +1,26 @@
+name: CommentaryV
+options:
+  bundleIdPrefix: app.commentaryv
+  deploymentTarget:
+    iOS: "26.0"
+packages:
+  CommentaryCore:
+    path: Packages/CommentaryCore
+targets:
+  CommentaryV:
+    type: application
+    platform: iOS
+    deploymentTarget: "26.0"
+    sources:
+      - App
+    dependencies:
+      - package: CommentaryCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.commentaryv.CommentaryV
+        INFOPLIST_FILE: App/Info.plist
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        CODE_SIGNING_ALLOWED: "NO"

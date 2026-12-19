@@ -1,0 +1,517 @@
+{
+  "version": 1,
+  "phrases": [
+    {
+      "id": "gameStart-hype-1",
+      "event": "gameStart",
+      "intensity": 2,
+      "style": "hype",
+      "text": "Welcome to the court, folks! Let's get this game started!",
+      "enabled": true
+    },
+    {
+      "id": "gameStart-hype-2",
+      "event": "gameStart",
+      "intensity": 2,
+      "style": "hype",
+      "text": "Paddles up, everybody! Here we go!",
+      "enabled": true
+    },
+    {
+      "id": "gameStart-hype-3",
+      "event": "gameStart",
+      "intensity": 2,
+      "style": "hype",
+      "text": "The crowd is buzzing, and we are underway!",
+      "enabled": true
+    },
+    {
+      "id": "gameStart-hype-4",
+      "event": "gameStart",
+      "intensity": 2,
+      "style": "hype",
+      "text": "It's game time, and this one is going to be a ride!",
+      "enabled": true
+    },
+    {
+      "id": "gameStart-hype-5",
+      "event": "gameStart",
+      "intensity": 2,
+      "style": "hype",
+      "text": "Let's play pickleball! The energy is electric!",
+      "enabled": true
+    },
+    {
+      "id": "gameStart-hype-6",
+      "event": "gameStart",
+      "intensity": 2,
+      "style": "hype",
+      "text": "Two teams, one net, and a whole lot of attitude. Here we go!",
+      "enabled": true
+    },
+    {
+      "id": "gameStart-hype-7",
+      "event": "gameStart",
+      "intensity": 2,
+      "style": "hype",
+      "text": "Serve's up, nerves are high, and we are live!",
+      "enabled": true
+    },
+    {
+      "id": "gameStart-hype-8",
+      "event": "gameStart",
+      "intensity": 2,
+      "style": "hype",
+      "text": "Strap in, because this one is going to be fun!",
+      "enabled": true
+    },
+    {
+      "id": "gameStart-calm-1",
+      "event": "gameStart",
+      "intensity": 2,
+      "style": "calm",
+      "text": "Welcome to the court. Let's begin.",
+      "enabled": true
+    },
+    {
+      "id": "gameStart-calm-2",
+      "event": "gameStart",
+      "intensity": 2,
+      "style": "calm",
+      "text": "Both teams are ready, and we are underway.",
+      "enabled": true
+    },
+    {
+      "id": "gameStart-calm-3",
+      "event": "gameStart",
+      "intensity": 2,
+      "style": "calm",
+      "text": "A fine day for pickleball. Here we go.",
+      "enabled": true
+    },
+    {
+      "id": "gameStart-calm-4",
+      "event": "gameStart",
+      "intensity": 2,
+      "style": "calm",
+      "text": "Paddles ready. Let's see some good rallies.",
+      "enabled": true
+    },
+    {
+      "id": "gameStart-calm-5",
+      "event": "gameStart",
+      "intensity": 2,
+      "style": "calm",
+      "text": "The match is under way. Settle in.",
+      "enabled": true
+    },
+    {
+      "id": "gameStart-calm-6",
+      "event": "gameStart",
+      "intensity": 2,
+      "style": "calm",
+      "text": "Here we go. Nice and steady to start.",
+      "enabled": true
+    },
+    {
+      "id": "gameStart-calm-7",
+      "event": "gameStart",
+      "intensity": 2,
+      "style": "calm",
+      "text": "Players in position, and we begin.",
+      "enabled": true
+    },
+    {
+      "id": "gameStart-calm-8",
+      "event": "gameStart",
+      "intensity": 2,
+      "style": "calm",
+      "text": "A calm start. Let's enjoy the game.",
+      "enabled": true
+    },
+    {
+      "id": "rallyEndWinner-hype-1",
+      "event": "rallyEndWinner",
+      "intensity": 3,
+      "style": "hype",
+      "text": "{team} takes that one in style!",
+      "enabled": true
+    },
+    {
+      "id": "rallyEndWinner-hype-2",
+      "event": "rallyEndWinner",
+      "intensity": 2,
+      "style": "hype",
+      "text": "What a point by {team}!",
+      "enabled": true
+    },
+    {
+      "id": "rallyEndWinner-hype-3",
+      "event": "rallyEndWinner",
+      "intensity": 3,
+      "style": "hype",
+      "text": "{team} is on fire right now!",
+      "enabled": true
+    },
+    {
+      "id": "rallyEndWinner-hype-4",
+      "event": "rallyEndWinner",
+      "intensity": 2,
+      "style": "hype",
+      "text": "Absolutely brilliant from {team}!",
+      "enabled": true
+    },
+    {
+      "id": "rallyEndWinner-hype-5",
+      "event": "rallyEndWinner",
+      "intensity": 3,
+      "style": "hype",
+      "text": "{team} finishes it off with authority!",
+      "enabled": true
+    },
+    {
+      "id": "rallyEndWinner-hype-6",
+      "event": "rallyEndWinner",
+      "intensity": 2,
+      "style": "hype",
+      "text": "Boom! {team} wins the rally!",
+      "enabled": true
+    },
+    {
+      "id": "rallyEndWinner-hype-7",
+      "event": "rallyEndWinner",
+      "intensity": 3,
+      "style": "hype",
+      "text": "Unbelievable! {team} is not slowing down!",
+      "enabled": true
+    },
+    {
+      "id": "rallyEndWinner-hype-8",
+      "event": "rallyEndWinner",
+      "intensity": 2,
+      "style": "hype",
+      "text": "{team} makes it look easy!",
+      "enabled": true
+    },
+    {
+      "id": "rallyEndWinner-calm-1",
+      "event": "rallyEndWinner",
+      "intensity": 3,
+      "style": "calm",
+      "text": "Nicely played by {team}.",
+      "enabled": true
+    },
+    {
+      "id": "rallyEndWinner-calm-2",
+      "event": "rallyEndWinner",
+      "intensity": 2,
+      "style": "calm",
+      "text": "That point goes to {team}.",
+      "enabled": true
+    },
+    {
+      "id": "rallyEndWinner-calm-3",
+      "event": "rallyEndWinner",
+      "intensity": 3,
+      "style": "calm",
+      "text": "{team} wins the rally.",
+      "enabled": true
+    },
+    {
+      "id": "rallyEndWinner-calm-4",
+      "event": "rallyEndWinner",
+      "intensity": 2,
+      "style": "calm",
+      "text": "Good patience from {team}.",
+      "enabled": true
+    },
+    {
+      "id": "rallyEndWinner-calm-5",
+      "event": "rallyEndWinner",
+      "intensity": 3,
+      "style": "calm",
+      "text": "A well earned point for {team}.",
+      "enabled": true
+    },
+    {
+      "id": "rallyEndWinner-calm-6",
+      "event": "rallyEndWinner",
+      "intensity": 2,
+      "style": "calm",
+      "text": "{team} closes it out cleanly.",
+      "enabled": true
+    },
+    {
+      "id": "rallyEndWinner-calm-7",
+      "event": "rallyEndWinner",
+      "intensity": 3,
+      "style": "calm",
+      "text": "Solid finish by {team}.",
+      "enabled": true
+    },
+    {
+      "id": "rallyEndWinner-calm-8",
+      "event": "rallyEndWinner",
+      "intensity": 2,
+      "style": "calm",
+      "text": "{team} takes that one.",
+      "enabled": true
+    },
+    {
+      "id": "rallyEndNeutral-hype-1",
+      "event": "rallyEndNeutral",
+      "intensity": 2,
+      "style": "hype",
+      "text": "And that's the end of that rally!",
+      "enabled": true
+    },
+    {
+      "id": "rallyEndNeutral-hype-2",
+      "event": "rallyEndNeutral",
+      "intensity": 2,
+      "style": "hype",
+      "text": "What a battle that was!",
+      "enabled": true
+    },
+    {
+      "id": "rallyEndNeutral-hype-3",
+      "event": "rallyEndNeutral",
+      "intensity": 2,
+      "style": "hype",
+      "text": "Phew! Let's catch our breath!",
+      "enabled": true
+    },
+    {
+      "id": "rallyEndNeutral-hype-4",
+      "event": "rallyEndNeutral",
+      "intensity": 2,
+      "style": "hype",
+      "text": "That rally had everything!",
+      "enabled": true
+    },
+    {
+      "id": "rallyEndNeutral-hype-5",
+      "event": "rallyEndNeutral",
+      "intensity": 2,
+      "style": "hype",
+      "text": "The crowd is on its feet after that one!",
+      "enabled": true
+    },
+    {
+      "id": "rallyEndNeutral-hype-6",
+      "event": "rallyEndNeutral",
+      "intensity": 2,
+      "style": "hype",
+      "text": "Wow, what an exchange!",
+      "enabled": true
+    },
+    {
+      "id": "rallyEndNeutral-hype-7",
+      "event": "rallyEndNeutral",
+      "intensity": 2,
+      "style": "hype",
+      "text": "Back to the baseline for the next one!",
+      "enabled": true
+    },
+    {
+      "id": "rallyEndNeutral-hype-8",
+      "event": "rallyEndNeutral",
+      "intensity": 2,
+      "style": "hype",
+      "text": "Great hustle from everybody out there!",
+      "enabled": true
+    },
+    {
+      "id": "rallyEndNeutral-calm-1",
+      "event": "rallyEndNeutral",
+      "intensity": 2,
+      "style": "calm",
+      "text": "That rally is over.",
+      "enabled": true
+    },
+    {
+      "id": "rallyEndNeutral-calm-2",
+      "event": "rallyEndNeutral",
+      "intensity": 2,
+      "style": "calm",
+      "text": "A good exchange there.",
+      "enabled": true
+    },
+    {
+      "id": "rallyEndNeutral-calm-3",
+      "event": "rallyEndNeutral",
+      "intensity": 2,
+      "style": "calm",
+      "text": "Players reset for the next point.",
+      "enabled": true
+    },
+    {
+      "id": "rallyEndNeutral-calm-4",
+      "event": "rallyEndNeutral",
+      "intensity": 2,
+      "style": "calm",
+      "text": "Plenty of effort in that one.",
+      "enabled": true
+    },
+    {
+      "id": "rallyEndNeutral-calm-5",
+      "event": "rallyEndNeutral",
+      "intensity": 2,
+      "style": "calm",
+      "text": "On to the next rally.",
+      "enabled": true
+    },
+    {
+      "id": "rallyEndNeutral-calm-6",
+      "event": "rallyEndNeutral",
+      "intensity": 2,
+      "style": "calm",
+      "text": "Nice play from both sides.",
+      "enabled": true
+    },
+    {
+      "id": "rallyEndNeutral-calm-7",
+      "event": "rallyEndNeutral",
+      "intensity": 2,
+      "style": "calm",
+      "text": "A short break, then we go again.",
+      "enabled": true
+    },
+    {
+      "id": "rallyEndNeutral-calm-8",
+      "event": "rallyEndNeutral",
+      "intensity": 2,
+      "style": "calm",
+      "text": "A tidy rally from both teams.",
+      "enabled": true
+    },
+    {
+      "id": "gameEnd-hype-1",
+      "event": "gameEnd",
+      "intensity": 2,
+      "style": "hype",
+      "text": "That's the game! What a match!",
+      "enabled": true
+    },
+    {
+      "id": "gameEnd-hype-2",
+      "event": "gameEnd",
+      "intensity": 2,
+      "style": "hype",
+      "text": "And it's all over! Fantastic pickleball, everybody!",
+      "enabled": true
+    },
+    {
+      "id": "gameEnd-hype-3",
+      "event": "gameEnd",
+      "intensity": 2,
+      "style": "hype",
+      "text": "Game, set, and what a finish!",
+      "enabled": true
+    },
+    {
+      "id": "gameEnd-hype-4",
+      "event": "gameEnd",
+      "intensity": 2,
+      "style": "hype",
+      "text": "The final point is in the books! Give them a round of applause!",
+      "enabled": true
+    },
+    {
+      "id": "gameEnd-hype-5",
+      "event": "gameEnd",
+      "intensity": 2,
+      "style": "hype",
+      "text": "What a way to end it! Great game, all four of you!",
+      "enabled": true
+    },
+    {
+      "id": "gameEnd-hype-6",
+      "event": "gameEnd",
+      "intensity": 2,
+      "style": "hype",
+      "text": "And that's a wrap! Handshakes at the net!",
+      "enabled": true
+    },
+    {
+      "id": "gameEnd-hype-7",
+      "event": "gameEnd",
+      "intensity": 2,
+      "style": "hype",
+      "text": "Done and dusted! That was a thriller!",
+      "enabled": true
+    },
+    {
+      "id": "gameEnd-hype-8",
+      "event": "gameEnd",
+      "intensity": 2,
+      "style": "hype",
+      "text": "The game is over, and everybody gave it their all!",
+      "enabled": true
+    },
+    {
+      "id": "gameEnd-calm-1",
+      "event": "gameEnd",
+      "intensity": 2,
+      "style": "calm",
+      "text": "And that is the game. Well played, everyone.",
+      "enabled": true
+    },
+    {
+      "id": "gameEnd-calm-2",
+      "event": "gameEnd",
+      "intensity": 2,
+      "style": "calm",
+      "text": "The game is over. Good sportsmanship all round.",
+      "enabled": true
+    },
+    {
+      "id": "gameEnd-calm-3",
+      "event": "gameEnd",
+      "intensity": 2,
+      "style": "calm",
+      "text": "That concludes the match. Nicely done.",
+      "enabled": true
+    },
+    {
+      "id": "gameEnd-calm-4",
+      "event": "gameEnd",
+      "intensity": 2,
+      "style": "calm",
+      "text": "A fine game from both teams.",
+      "enabled": true
+    },
+    {
+      "id": "gameEnd-calm-5",
+      "event": "gameEnd",
+      "intensity": 2,
+      "style": "calm",
+      "text": "The match is complete. Thanks for playing.",
+      "enabled": true
+    },
+    {
+      "id": "gameEnd-calm-6",
+      "event": "gameEnd",
+      "intensity": 2,
+      "style": "calm",
+      "text": "Well played by all. Time for a handshake.",
+      "enabled": true
+    },
+    {
+      "id": "gameEnd-calm-7",
+      "event": "gameEnd",
+      "intensity": 2,
+      "style": "calm",
+      "text": "And that's the end. A good contest.",
+      "enabled": true
+    },
+    {
+      "id": "gameEnd-calm-8",
+      "event": "gameEnd",
+      "intensity": 2,
+      "style": "calm",
+      "text": "Game over. A pleasure to watch.",
+      "enabled": true
+    }
+  ]
+}
