@@ -63,6 +63,6 @@ public final class GameStore: Sendable {
         return items
             .filter { FileManager.default.fileExists(atPath: $0.appendingPathComponent("game.json").path) }
             .sorted { $0.lastPathComponent > $1.lastPathComponent }
-            .map { GameFolder(url: $0) }
+            .map { GameFolder(url: root.appendingPathComponent($0.lastPathComponent, isDirectory: true)) }
     }
 }
